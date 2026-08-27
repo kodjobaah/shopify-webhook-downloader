@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "admin_graphql_api_id": "gid://shopify/DeliveryProfile/1",
+  "name": "Example Delivery Profile",
+  "default": false,
+  "profile_type": null,
+  "version": 1
+}

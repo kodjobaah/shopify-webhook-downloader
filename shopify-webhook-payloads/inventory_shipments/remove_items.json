@@ -1,0 +1,12 @@
+{
+  "id": "gid://shopify/InventoryShipment/3921201",
+  "items_removed": [
+    {
+      "id": "gid://shopify/InventoryShipmentLineItem/82243"
+    },
+    {
+      "id": "gid://shopify/InventoryShipmentLineItem/57116"
+    }
+  ],
+  "happened_at": "2023-09-01T08:19:56-04:00"
+}

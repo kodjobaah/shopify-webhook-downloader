@@ -1,0 +1,8 @@
+{
+  "admin_graphql_api_id": "gid://shopify/DiscountCodeNode/1",
+  "redeem_code": {
+    "id": "gid://shopify/DiscountRedeemCode/1",
+    "code": "code1"
+  },
+  "updated_at": "2018-08-29T17:00:00.000Z"
+}

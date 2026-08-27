@@ -1,0 +1,6 @@
+{
+  "id": "gid://shopify/Metaobject/123",
+  "type": "example-type",
+  "handle": "example-metaobject",
+  "created_by_app_id": "gid://shopify/ApiClient/333"
+}

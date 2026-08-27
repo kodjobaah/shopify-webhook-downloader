@@ -1,0 +1,5 @@
+{
+  "id": "gid://shopify/MetafieldDefinition/1",
+  "type": "ShopifyMetafields::Types::SingleLineTextFieldType",
+  "created_by_app_id": null
+}

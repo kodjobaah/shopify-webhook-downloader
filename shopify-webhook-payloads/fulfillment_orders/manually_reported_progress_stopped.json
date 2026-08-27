@@ -1,0 +1,12 @@
+{
+  "fulfillment_order": {
+    "id": "gid://shopify/FulfillmentOrder/1",
+    "status": "open"
+  },
+  "progress_stopped_by_app": {
+    "id": "gid://shopify/App/12345"
+  },
+  "progress_stopped_by_user": {
+    "id": "gid://shopify/StaffMember/12345"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "customer_id": 706405506930370000,
+  "phone_number": null,
+  "whats_app_marketing_consent": {
+    "state": null,
+    "opt_in_level": null,
+    "updated_at": null,
+    "collected_from": "other"
+  }
+}

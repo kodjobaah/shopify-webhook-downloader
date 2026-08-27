@@ -1,0 +1,19 @@
+{
+  "id": 9080907654321,
+  "admin_graphql_api_id": "gid://shopify/ReverseDelivery/9080907654321",
+  "return": {
+    "id": 123134564567890,
+    "admin_graphql_api_id": "gid://shopify/Return/123134564567890"
+  },
+  "shipping_deliverable": {
+    "tracking": {
+      "carrier_name": "USPS",
+      "tracking_number": "123345345",
+      "tracking_url": null
+    },
+    "label": {
+      "public_file_url": null,
+      "created_at": null
+    }
+  }
+}
