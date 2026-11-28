@@ -1,8 +1,5 @@
 {
   "customerId": "gid://shopify/Customer/1",
-  "tags": [
-    "tag1",
-    "tag2"
-  ],
+  "tags": ["tag1", "tag2"],
   "occurredAt": "2005-05-05T05:00:00.000Z"
 }

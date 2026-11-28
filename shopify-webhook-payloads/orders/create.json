@@ -92,10 +92,7 @@
   "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
   "original_total_additional_fees_set": null,
   "original_total_duties_set": null,
-  "payment_gateway_names": [
-    "visa",
-    "bogus"
-  ],
+  "payment_gateway_names": ["visa", "bogus"],
   "phone": null,
   "po_number": null,
   "presentment_currency": "USD",

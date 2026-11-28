@@ -8,17 +8,11 @@
   "note": "Head Office Location",
   "buyer_experience_configuration": null,
   "admin_graphql_api_id": "gid://shopify/CompanyLocation/408372092144951419",
-  "tax_exemptions": [
-    "CA_BC_CONTRACTOR_EXEMPTION",
-    "CA_BC_RESELLER_EXEMPTION"
-  ],
+  "tax_exemptions": ["CA_BC_CONTRACTOR_EXEMPTION", "CA_BC_RESELLER_EXEMPTION"],
   "tax_settings": {
     "tax_registration_id": "1214214141",
     "tax_exempt": null,
-    "tax_exemptions": [
-      "CA_BC_CONTRACTOR_EXEMPTION",
-      "CA_BC_RESELLER_EXEMPTION"
-    ]
+    "tax_exemptions": ["CA_BC_CONTRACTOR_EXEMPTION", "CA_BC_RESELLER_EXEMPTION"]
   },
   "company": {
     "name": "Example Company",

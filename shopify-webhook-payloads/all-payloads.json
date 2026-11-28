@@ -39,13 +39,8 @@
   "app/scopes_update": {
     "id": 1,
     "shop_id": "gid://shopify/Shop/548380009",
-    "previous": [
-      "read_products"
-    ],
-    "current": [
-      "read_products",
-      "write_products"
-    ],
+    "previous": ["read_products"],
+    "current": ["read_products", "write_products"],
     "updated_at": "2024-06-25T00:00:00.000Z"
   },
   "app/uninstalled": {
@@ -100,9 +95,7 @@
     "multi_location_enabled": true,
     "setup_required": false,
     "pre_launch_enabled": false,
-    "enabled_presentment_currencies": [
-      "USD"
-    ],
+    "enabled_presentment_currencies": ["USD"],
     "marketing_sms_consent_enabled_at_checkout": false,
     "transactional_sms_disabled": false
   },
@@ -1472,18 +1465,12 @@
   },
   "customer.tags_added": {
     "customerId": "gid://shopify/Customer/1",
-    "tags": [
-      "tag1",
-      "tag2"
-    ],
+    "tags": ["tag1", "tag2"],
     "occurredAt": "2005-05-05T05:00:00.000Z"
   },
   "customer.tags_removed": {
     "customerId": "gid://shopify/Customer/1",
-    "tags": [
-      "tag1",
-      "tag2"
-    ],
+    "tags": ["tag1", "tag2"],
     "occurredAt": "2005-05-05T05:00:00.000Z"
   },
   "customers_email_marketing_consent/update": {
@@ -1560,11 +1547,7 @@
       "email": "john@example.com",
       "phone": "555-625-1199"
     },
-    "orders_requested": [
-      299938,
-      280263,
-      220458
-    ],
+    "orders_requested": [299938, 280263, 220458],
     "data_request": {
       "id": 9999
     }
@@ -1655,9 +1638,7 @@
     "status": "failed",
     "errors": [
       {
-        "customer_ids": [
-          1
-        ],
+        "customer_ids": [1],
         "field": "merge_in_progress",
         "message": "John Doe is currently being merged."
       }
@@ -1681,11 +1662,7 @@
       "email": "john@example.com",
       "phone": "555-625-1199"
     },
-    "orders_to_redact": [
-      299938,
-      280263,
-      220458
-    ]
+    "orders_to_redact": [299938, 280263, 220458]
   },
   "customers/update": {
     "id": 706405506930370000,
@@ -2908,9 +2885,7 @@
       }
     ],
     "tracking_number": "1z827wk74630",
-    "tracking_numbers": [
-      "1z827wk74630"
-    ],
+    "tracking_numbers": ["1z827wk74630"],
     "tracking_url": "https://www.ups.com/WebTracking?loc=en_US&requester=ST&trackNums=1z827wk74630",
     "tracking_urls": [
       "https://www.ups.com/WebTracking?loc=en_US&requester=ST&trackNums=1z827wk74630"
@@ -3215,9 +3190,7 @@
       }
     ],
     "tracking_number": "1z827wk74630",
-    "tracking_numbers": [
-      "1z827wk74630"
-    ],
+    "tracking_numbers": ["1z827wk74630"],
     "tracking_url": "https://www.ups.com/WebTracking?loc=en_US&requester=ST&trackNums=1z827wk74630",
     "tracking_urls": [
       "https://www.ups.com/WebTracking?loc=en_US&requester=ST&trackNums=1z827wk74630"
@@ -3866,10 +3839,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -4449,10 +4419,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -5071,10 +5038,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -5654,10 +5618,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -6237,10 +6198,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -6820,10 +6778,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -7418,10 +7373,7 @@
     "order_status_url": "https://jsmith.myshopify.com/548380009/orders/123456abcd/authenticate?key=abcdefg",
     "original_total_additional_fees_set": null,
     "original_total_duties_set": null,
-    "payment_gateway_names": [
-      "visa",
-      "bogus"
-    ],
+    "payment_gateway_names": ["visa", "bogus"],
     "phone": null,
     "po_number": null,
     "presentment_currency": "USD",
@@ -8029,21 +7981,14 @@
       "options": [
         {
           "name": "Title",
-          "values": [
-            "151cm",
-            "155cm",
-            "158cm"
-          ]
+          "values": ["151cm", "155cm", "158cm"]
         }
       ],
       "seo": {
         "title": "seo title",
         "description": "seo description"
       },
-      "tags": [
-        "tag1",
-        "tag2"
-      ],
+      "tags": ["tag1", "tag2"],
       "variants": {
         "edges": [
           {
@@ -8149,21 +8094,14 @@
       "options": [
         {
           "name": "Title",
-          "values": [
-            "151cm",
-            "155cm",
-            "158cm"
-          ]
+          "values": ["151cm", "155cm", "158cm"]
         }
       ],
       "seo": {
         "title": "seo title",
         "description": "seo description"
       },
-      "tags": [
-        "tag1",
-        "tag2"
-      ],
+      "tags": ["tag1", "tag2"],
       "variants": {
         "edges": [
           {
@@ -8292,10 +8230,7 @@
           "name": "Title",
           "product_id": 788032119674292900,
           "position": 1,
-          "values": [
-            "Small",
-            "Medium"
-          ]
+          "values": ["Small", "Medium"]
         }
       ]
     }
@@ -8387,10 +8322,7 @@
           "name": "Title",
           "product_id": 788032119674292900,
           "position": 1,
-          "values": [
-            "Small",
-            "Medium"
-          ]
+          "values": ["Small", "Medium"]
         }
       ]
     }
@@ -9341,10 +9273,7 @@
           "name": "Title",
           "product_id": 788032119674292900,
           "position": 1,
-          "values": [
-            "Small",
-            "Medium"
-          ]
+          "values": ["Small", "Medium"]
         }
       ]
     }
@@ -9436,10 +9365,7 @@
           "name": "Title",
           "product_id": 788032119674292900,
           "position": 1,
-          "values": [
-            "Small",
-            "Medium"
-          ]
+          "values": ["Small", "Medium"]
         }
       ]
     }
@@ -9469,17 +9395,13 @@
     "admin_graphql_api_app": "gid://shopify/App/2525000003",
     "app_id": null,
     "description": null,
-    "options": [
-      "Delivery every"
-    ],
+    "options": ["Delivery every"],
     "position": null,
     "summary": "1 delivery frequency,  discount",
     "selling_plans": [
       {
         "name": "Pay every month deliver every month",
-        "options": [
-          "month"
-        ],
+        "options": ["month"],
         "position": null,
         "description": null,
         "billing_policy": {
@@ -9513,17 +9435,13 @@
     "admin_graphql_api_app": "gid://shopify/App/2525000003",
     "app_id": null,
     "description": null,
-    "options": [
-      "Delivery every"
-    ],
+    "options": ["Delivery every"],
     "position": null,
     "summary": "1 delivery frequency,  discount",
     "selling_plans": [
       {
         "name": "Pay every month deliver every month",
-        "options": [
-          "month"
-        ],
+        "options": ["month"],
         "position": null,
         "description": null,
         "billing_policy": {
@@ -9601,9 +9519,7 @@
     "multi_location_enabled": true,
     "setup_required": false,
     "pre_launch_enabled": false,
-    "enabled_presentment_currencies": [
-      "USD"
-    ],
+    "enabled_presentment_currencies": ["USD"],
     "marketing_sms_consent_enabled_at_checkout": false,
     "transactional_sms_disabled": false
   },

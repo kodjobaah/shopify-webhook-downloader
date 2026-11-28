@@ -109,9 +109,7 @@ const discoveredPayloads = await page.evaluate(() => {
     .map((heading) => {
       const headingText = heading.textContent?.trim() ?? "";
 
-      const topic = headingText
-        .replace(/:\s*Sample Payload\s*$/i, "")
-        .trim();
+      const topic = headingText.replace(/:\s*Sample Payload\s*$/i, "").trim();
 
       /*
        * Find the first <pre> after this heading.
