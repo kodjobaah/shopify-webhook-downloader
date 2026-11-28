@@ -6,11 +6,7 @@
     "email": "john@example.com",
     "phone": "555-625-1199"
   },
-  "orders_requested": [
-    299938,
-    280263,
-    220458
-  ],
+  "orders_requested": [299938, 280263, 220458],
   "data_request": {
     "id": 9999
   }

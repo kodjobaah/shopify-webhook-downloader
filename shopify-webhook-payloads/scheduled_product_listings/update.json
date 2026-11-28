@@ -80,10 +80,7 @@
         "name": "Title",
         "product_id": 788032119674292900,
         "position": 1,
-        "values": [
-          "Small",
-          "Medium"
-        ]
+        "values": ["Small", "Medium"]
       }
     ]
   }

@@ -40,21 +40,14 @@
     "options": [
       {
         "name": "Title",
-        "values": [
-          "151cm",
-          "155cm",
-          "158cm"
-        ]
+        "values": ["151cm", "155cm", "158cm"]
       }
     ],
     "seo": {
       "title": "seo title",
       "description": "seo description"
     },
-    "tags": [
-      "tag1",
-      "tag2"
-    ],
+    "tags": ["tag1", "tag2"],
     "variants": {
       "edges": [
         {

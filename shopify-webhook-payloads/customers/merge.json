@@ -5,9 +5,7 @@
   "status": "failed",
   "errors": [
     {
-      "customer_ids": [
-        1
-      ],
+      "customer_ids": [1],
       "field": "merge_in_progress",
       "message": "John Doe is currently being merged."
     }
